@@ -1,6 +1,23 @@
 ---
+# Deploy pelo cPanel > Git Version Control > "Deploy HEAD Commit".
+# Copia os arquivos do repositório para a raiz do domínio SEM apagar nada
+# (sem --delete). Não toca em: config.php, uploads, logs, .htaccess da raiz.
+# AJUSTE o caminho abaixo se a raiz do domínio não for esta.
 deployment:
   tasks:
-    - /bin/mkdir -p 2026/uploads/sponsors
-    - /bin/mkdir -p 2026/uploads/speakers
-    - /bin/mkdir -p 2026/logs
+    - /bin/mkdir -p /home/xdigcomb/congressis.com.br/2026/config
+    - /bin/mkdir -p /home/xdigcomb/congressis.com.br/2026/uploads/sponsors
+    - /bin/mkdir -p /home/xdigcomb/congressis.com.br/2026/uploads/speakers
+    - /bin/mkdir -p /home/xdigcomb/congressis.com.br/2026/logs
+    - >-
+      /usr/bin/rsync -rlt
+      --exclude=/.git --exclude=/.github --exclude=/.claude
+      --exclude=/.cpanel.yml --exclude=/.gitignore --exclude=/DEPLOY.md
+      --exclude=/.htaccess
+      --exclude=/2026/config/config.php
+      --exclude=/2026/uploads/sponsors/*[!.]*
+      --exclude=/2026/uploads/speakers/*[!.]*
+      --exclude=/2026/logs/*.log
+      --exclude=/2026/install.php --exclude=/2026/seed.php
+      --exclude=/2026/preview --exclude=/2026/_convert_webp.php
+      ./ /home/xdigcomb/congressis.com.br/
