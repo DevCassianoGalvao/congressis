@@ -1,6 +1,6 @@
 ---
 deployment:
   tasks:
-    - /bin/mkdir -p uploads/sponsors
-    - /bin/mkdir -p uploads/speakers
-    - /bin/mkdir -p logs
+    - /bin/mkdir -p 2026/uploads/sponsors
+    - /bin/mkdir -p 2026/uploads/speakers
+    - /bin/mkdir -p 2026/logs

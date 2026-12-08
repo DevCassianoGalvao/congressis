@@ -281,7 +281,7 @@ h2{color:#13251B;font-size:1.1rem;margin-bottom:.5rem}
     <li>Configurar backup automático do banco no cPanel</li>
   </ul>
 
-  <a href="/admin/" class="btn" style="display:block;text-align:center;text-decoration:none;margin-top:1.4rem">
+  <a href="admin/" class="btn" style="display:block;text-align:center;text-decoration:none;margin-top:1.4rem">
     Ir para o painel →
   </a>
 
@@ -291,7 +291,7 @@ h2{color:#13251B;font-size:1.1rem;margin-bottom:.5rem}
   <div class="alert alert-warning">
     Delete este arquivo (<code>install.php</code>) do servidor imediatamente.
   </div>
-  <a href="/admin/" class="btn" style="display:block;text-align:center;text-decoration:none">Ir para o painel</a>
+  <a href="admin/" class="btn" style="display:block;text-align:center;text-decoration:none">Ir para o painel</a>
 
 <?php else: ?>
   <h1>Instalação — Congressis Mini-CRM</h1>

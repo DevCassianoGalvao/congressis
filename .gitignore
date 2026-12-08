@@ -1,10 +1,10 @@
 .claude/
-config/config.php
-logs/admin.log
-logs/php_errors.log
+2026/config/config.php
+2026/logs/admin.log
+2026/logs/php_errors.log
 
 # Arquivos enviados via upload (produção) — não commitar
-uploads/sponsors/*
-uploads/speakers/*
-!uploads/sponsors/.htaccess
-!uploads/speakers/.htaccess
+2026/uploads/sponsors/*
+2026/uploads/speakers/*
+!2026/uploads/sponsors/.htaccess
+!2026/uploads/speakers/.htaccess

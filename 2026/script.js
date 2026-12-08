@@ -262,7 +262,7 @@
 
     var checkoutUrl = buildCheckoutUrl(nome, email, celular, cpf);
 
-    fetch('/api/submit-lead.php', {
+    fetch('api/submit-lead.php', {
       method:  'POST',
       headers: { 'Content-Type': 'application/json' },
       body:    JSON.stringify(payload)
