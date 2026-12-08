@@ -27,3 +27,5 @@ jobs:
             **/DEPLOY.md
             **/node_modules/**
             **/_convert_webp.php
+            **/install.php
+            **/seed.php
