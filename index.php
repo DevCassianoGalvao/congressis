@@ -9,26 +9,24 @@ require __DIR__ . '/partials/header.php';
 <!-- ============ INÍCIO ============ -->
 <section class="hero" id="inicio">
   <div class="hero-bg" aria-hidden="true"><img src="/assets/img/pilares/serra.webp" alt="" width="2000" height="1333"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <span class="eyebrow">Saúde integrativa na Serra</span>
-      <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
-      <p class="hero-sub">Conectamos profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada e humana da saúde.</p>
-      <div class="hero-cta">
-        <a class="btn btn-gold" href="#quem-somos">Conheça o Congressis <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="/lancamento/">Ver como foi o lançamento</a>
-      </div>
-      <ul class="hero-pills" aria-label="Nossos temas">
-        <li>Saúde integral</li><li>Autocuidado</li><li>Longevidade</li>
-      </ul>
+  <div class="wrap hero-center">
+    <span class="eyebrow">Saúde integrativa na Serra</span>
+    <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
+    <p class="hero-sub">Conectamos profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada e humana da saúde.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#quem-somos">Conheça o Congressis <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="/lancamento/">Ver como foi o lançamento</a>
     </div>
-    <div class="hero-visual">
-      <figure class="hv-main"><img src="/assets/img/evento/grupo-final.webp" alt="Participantes reunidos no encerramento da edição de lançamento" width="1800" height="1200" fetchpriority="high"></figure>
-      <figure class="hv-side"><img src="/assets/img/evento/vivencia-mindfulness.webp" alt="Vivência de mindfulness no Congressis" width="1800" height="1200"></figure>
+    <ul class="hero-pills" aria-label="Nossos temas">
+      <li>Saúde integral</li><li>Autocuidado</li><li>Longevidade</li>
+    </ul>
+    <div class="hero-strip">
+      <figure><img src="/assets/img/evento/grupo-final.webp" alt="Participantes reunidos no encerramento da edição de lançamento" width="1800" height="1200" fetchpriority="high"></figure>
+      <figure><img src="/assets/img/evento/vivencia-mindfulness.webp" alt="Vivência de mindfulness no Congressis" width="1800" height="1200"></figure>
+      <figure><img src="/assets/img/evento/plateia-palco.webp" alt="Plateia acompanhando palestra no Congressis" width="1800" height="1200"></figure>
       <a class="hv-date" href="#eventos">
         <span class="hv-d">19</span>
         <span class="hv-t"><small>Próxima edição</small><b>Junho de 2027</b></span>
-        <span class="arr" aria-hidden="true">→</span>
       </a>
     </div>
   </div>
@@ -199,7 +197,7 @@ require __DIR__ . '/partials/header.php';
 
     <div class="founders">
       <article class="founder reveal">
-        <div class="founder-photo"><img src="/assets/img/fundadoras/adryelle.webp" alt="Dra. Adryelle Huber Puga" width="467" height="700" loading="lazy"></div>
+        <div class="founder-photo"><img src="/assets/img/fundadoras/adryelle.webp" alt="Dra. Adryelle Huber Puga" width="1024" height="1535" loading="lazy"></div>
         <div>
           <span class="founder-role">Fundadora</span>
           <h3>Dra. Adryelle Huber Puga</h3>
@@ -209,7 +207,7 @@ require __DIR__ . '/partials/header.php';
         </div>
       </article>
       <article class="founder reveal">
-        <div class="founder-photo"><img src="/assets/img/fundadoras/aretuza.webp" alt="Dra. Aretuza Pires dos Santos Lattanzi" width="467" height="700" loading="lazy" style="transform:scale(1.35);transform-origin:50% 18%"></div>
+        <div class="founder-photo"><img src="/assets/img/fundadoras/aretuza.webp" alt="Dra. Aretuza Pires dos Santos Lattanzi" width="1400" height="2100" loading="lazy"></div>
         <div>
           <span class="founder-role">Fundadora</span>
           <h3>Dra. Aretuza Pires dos Santos Lattanzi</h3>
