@@ -171,7 +171,6 @@ require __DIR__ . '/partials/header.php';
         <p>Promoção de saúde ao longo da vida, envelhecimento saudável e bem-estar.</p>
       </article>
     </div>
-    <p class="swipe-hint" aria-hidden="true">Deslize para ver os cinco pilares <span>→</span></p>
   </div>
 </section>
 

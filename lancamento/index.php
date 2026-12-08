@@ -56,6 +56,10 @@ $fotos = [
       </figure>
       <?php endforeach; ?>
     </div>
+    <div class="gallery-more reveal">
+      <p>Essas são algumas das fotos favoritas do dia. Quer ver tudo?</p>
+      <a class="btn btn-gold" href="/lancamento/fotos/">Ver todas as fotos (<?= count(require __DIR__ . '/../partials/galeria-2026.php') ?>) <span class="arr">→</span></a>
+    </div>
   </div>
 </section>
 
