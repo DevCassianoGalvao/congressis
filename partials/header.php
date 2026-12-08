@@ -5,7 +5,7 @@
  *   $page_og (imagem), $nav_active (id do item ativo), $hd_light (true = header claro desde o topo)
  */
 require_once __DIR__ . '/config.php';
-$page_title = $page_title ?? 'Congressis — Saúde integrativa, autocuidado e longevidade';
+$page_title = $page_title ?? 'Congressis - Saúde integrativa, autocuidado e longevidade';
 $page_desc  = $page_desc  ?? 'O Congressis é um movimento de educação, conexão e promoção da saúde que aproxima profissionais e comunidade.';
 $page_path  = $page_path  ?? '/';
 $page_og    = $page_og    ?? '/assets/img/pilares/serra.webp';

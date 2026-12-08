@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Assim foi o lançamento do Congressis – Saúde Integrativa na Serra';
+$page_title = 'Assim foi o lançamento do Congressis - Saúde Integrativa na Serra';
 $page_desc  = 'Fotos e depoimentos da edição de lançamento do Congressis em Nova Friburgo (RJ). Próxima edição: 19 de junho de 2027.';
 $page_path  = '/lancamento/';
 $page_og    = '/assets/img/evento/grupo-final.webp';

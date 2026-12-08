@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Movimento Congressis — Atividades paralelas';
+$page_title = 'Movimento Congressis - Atividades paralelas';
 $page_desc  = 'Aulas online, encontros e atividades paralelas que mantêm o Congressis em movimento ao longo do ano.';
 $page_path  = '/movimento/';
 $page_og    = '/assets/img/evento/palestra-fala.webp';

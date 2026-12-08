@@ -54,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Login — Congressis Admin</title>
+<title>Login - Congressis Admin</title>
 <?php $bp = defined('BASE_PATH') ? BASE_PATH : ''; ?>
 <link rel="icon" type="image/png" href="<?= $bp ?>/assets/favicon-emblem.png">
 <link rel="stylesheet" href="<?= $bp ?>/admin/assets/admin.css">

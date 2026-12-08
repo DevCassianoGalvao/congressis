@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Viva SIS — Vivências Congressis';
+$page_title = 'Viva SIS - Vivências Congressis';
 $page_desc  = 'Imersões e vivências práticas de autocuidado e saúde integrativa. Próxima imersão: 20 de março de 2027.';
 $page_path  = '/viva-sis/';
 $page_og    = '/assets/img/evento/vivencia-sound-healing.webp';

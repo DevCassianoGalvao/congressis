@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Todas as fotos do lançamento — Congressis 2026';
+$page_title = 'Todas as fotos do lançamento - Congressis 2026';
 $page_desc  = 'Galeria completa com as fotos da edição de lançamento do Congressis, em Nova Friburgo (RJ): palco, vivências, networking e expositores.';
 $page_path  = '/lancamento/fotos/';
 $page_og    = '/assets/img/evento/grupo-final.webp';

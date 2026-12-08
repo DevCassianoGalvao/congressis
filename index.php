@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Congressis — Saúde é conhecimento. Cuidado é transformação.';
+$page_title = 'Congressis - Saúde é conhecimento. Cuidado é transformação.';
 $page_desc  = 'Movimento de educação, conexão e promoção da saúde que aproxima profissionais da saúde e comunidade em torno do autocuidado, da prevenção e da longevidade.';
 $page_path  = '/';
 $page_og    = '/assets/img/evento/grupo-final.webp';

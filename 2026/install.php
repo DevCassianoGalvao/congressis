@@ -229,7 +229,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $all_ok) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Instalação — Congressis Mini-CRM</title>
+<title>Instalação - Congressis Mini-CRM</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:system-ui,sans-serif;background:#13251B;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem}
