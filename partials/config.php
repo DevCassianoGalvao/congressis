@@ -6,7 +6,7 @@ const SITE_INSTA    = 'congressis_brasil';
 const SITE_WA_GROUP = 'https://chat.whatsapp.com/CdQbWQYc9qs5hDwysBxfKf';
 
 // Número do WhatsApp da equipe (DDI+DDD+número, só dígitos). Usado no botão "Seja um parceiro".
-const SITE_WA_PHONE = '';
+const SITE_WA_PHONE = '5522981112585';
 const SITE_WA_MSG   = 'Quero ser parceiro do Congressis';
 define('SITE_WA_PARTNER', SITE_WA_PHONE !== ''
     ? 'https://wa.me/' . SITE_WA_PHONE . '?text=' . rawurlencode(SITE_WA_MSG)
