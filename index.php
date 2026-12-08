@@ -8,23 +8,22 @@ require __DIR__ . '/partials/header.php';
 
 <!-- ============ INÍCIO ============ -->
 <section class="hero" id="inicio">
-  <div class="hero-bg" aria-hidden="true"><img src="/assets/brand/textura.webp" alt="" width="2400" height="1642"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow">Saúde integrativa na Serra</span>
-      <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
-      <p class="hero-sub">Conectamos profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada e humana da saúde.</p>
-      <div class="hero-cta">
-        <a class="btn btn-gold" href="/lancamento/">Veja como foi a edição 2026 <span class="arr">→</span></a>
-        <a class="btn btn-ghost" href="#quem-somos">Conheça o Congressis</a>
-      </div>
-      <ul class="hero-pills" aria-label="Nossos temas">
-        <li>Saúde integral</li><li>Autocuidado</li><li>Longevidade</li>
-      </ul>
+  <div class="hero-bg" aria-hidden="true"><img src="/assets/img/pilares/serra.webp" alt="" width="2000" height="1333"></div>
+  <div class="wrap hero-center">
+    <span class="eyebrow">Saúde integrativa na Serra</span>
+    <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
+    <p class="hero-sub">Conectamos profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada e humana da saúde.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#quem-somos">Conheça o Congressis <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="/lancamento/">Veja como foi a edição 2026</a>
     </div>
-    <div class="hero-visual">
-      <figure class="hv-main"><img src="/assets/img/evento/grupo-final.webp" alt="Participantes reunidos no encerramento da edição de lançamento do Congressis" width="1800" height="1200" fetchpriority="high"></figure>
-      <figure class="hv-sec"><img src="/assets/img/evento/vivencia-mindfulness.webp" alt="Vivência de mindfulness no Congressis" width="1800" height="1200"></figure>
+    <ul class="hero-pills" aria-label="Nossos temas">
+      <li>Saúde integral</li><li>Autocuidado</li><li>Longevidade</li>
+    </ul>
+    <div class="hero-strip">
+      <figure><img src="/assets/img/evento/grupo-final.webp" alt="Participantes reunidos no encerramento da edição de lançamento" width="1800" height="1200" fetchpriority="high"></figure>
+      <figure><img src="/assets/img/evento/vivencia-mindfulness.webp" alt="Vivência de mindfulness no Congressis" width="1800" height="1200"></figure>
+      <figure><img src="/assets/img/evento/plateia-palco.webp" alt="Plateia acompanhando palestra no Congressis" width="1800" height="1200"></figure>
       <a class="hv-date" href="#eventos">
         <span class="hv-d">19</span>
         <span class="hv-t"><small>Próxima edição</small><b>Junho de 2027</b></span>

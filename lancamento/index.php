@@ -31,17 +31,28 @@ $fotos = [
 ];
 ?>
 
-<section class="phero">
-  <div class="phero-bg"><img src="/assets/img/evento/celebracao.webp" alt="" width="1800" height="1200"></div>
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / <a href="/#eventos">Eventos e experiências</a> / Lançamento</nav>
-    <span class="eyebrow">Edição de lançamento · Nova Friburgo (RJ)</span>
-    <h1>Assim foi o lançamento do Congressis – Saúde Integrativa na <em>Serra</em></h1>
-    <p class="lead">Um dia de imersão em ciência, práticas integrativas e conexões. Profissionais, estudantes e comunidade reunidos em torno de uma visão mais humana e integrada da saúde.</p>
+<section class="phero phero--split">
+  <div class="phero-bg" aria-hidden="true"><img src="/assets/brand/textura.webp" alt="" width="2400" height="1642"></div>
+  <div class="wrap phero-grid">
+    <div class="phero-copy">
+      <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> / <a href="/#eventos">Eventos e experiências</a> / Lançamento</nav>
+      <span class="eyebrow">Edição de lançamento · Nova Friburgo (RJ)</span>
+      <h1>Assim foi o lançamento do Congressis – Saúde Integrativa na <em>Serra</em></h1>
+      <p class="lead">Um dia de imersão em ciência, práticas integrativas e conexões. Profissionais, estudantes e comunidade reunidos em torno de uma visão mais humana e integrada da saúde.</p>
+      <div class="phero-cta">
+        <a class="btn btn-gold" href="/lancamento/fotos/">Ver todas as fotos <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#galeria">Ver destaques</a>
+      </div>
+    </div>
+    <div class="phero-visual">
+      <figure class="pv-main"><img src="/assets/img/evento/celebracao.webp" alt="Celebração ao final do dia na edição de lançamento do Congressis" width="1800" height="1200" fetchpriority="high"></figure>
+      <figure class="pv-sec"><img src="/assets/img/evento/abertura-fundadoras.webp" alt="Abertura oficial com as fundadoras" width="1800" height="1200"></figure>
+      <div class="pv-badge"><span class="pv-d">29</span><span class="pv-t"><small>Edição de lançamento</small><b>Agosto de 2026</b></span></div>
+    </div>
   </div>
 </section>
 
-<section class="sec bg-cream-2">
+<section class="sec bg-cream-2" id="galeria">
   <div class="wrap">
     <div class="head reveal">
       <span class="eyebrow">Galeria</span>
