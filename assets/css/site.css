@@ -580,11 +580,11 @@ p{max-width:68ch}
 .phero-visual{position:relative;padding:0 0 2.5rem 2rem}
 .phero-visual::before{content:"";position:absolute;inset:-1.2rem -1.2rem 1.3rem 3.2rem;border:1px solid rgba(217,190,131,.45);border-radius:calc(var(--r) + 150px) calc(var(--r) + 150px) var(--r) var(--r)}
 .pv-main{position:relative;overflow:hidden;aspect-ratio:4/4.4;border-radius:var(--r);border-top-left-radius:999px;border-top-right-radius:999px;box-shadow:0 50px 90px -40px rgba(0,0,0,.75)}
-.pv-main img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.pv-main img{width:100%;height:100%;object-fit:cover;object-position:20% 40%}
 .pv-main::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(14,28,21,.35));pointer-events:none}
-.pv-sec{position:absolute;left:0;bottom:0;width:38%;aspect-ratio:1/1.1;border-radius:var(--r);overflow:hidden;border:5px solid #17301F;box-shadow:0 30px 60px -25px rgba(0,0,0,.7)}
+.pv-sec{position:absolute;left:-.4rem;bottom:0;width:28%;aspect-ratio:1/1.1;border-radius:var(--r);overflow:hidden;border:5px solid #17301F;box-shadow:0 30px 60px -25px rgba(0,0,0,.7)}
 .pv-sec img{width:100%;height:100%;object-fit:cover}
-.pv-badge{--gold-ink:#8C6420;position:absolute;right:-.6rem;bottom:.4rem;display:flex;align-items:center;gap:1rem;padding:1rem 1.4rem;border-radius:var(--r);background:var(--cream-2);color:var(--green-deep);box-shadow:0 30px 60px -25px rgba(0,0,0,.65)}
+.pv-badge{--gold-ink:#8C6420;position:absolute;right:-.6rem;top:1.6rem;display:flex;align-items:center;gap:1rem;padding:1rem 1.4rem;border-radius:var(--r);background:var(--cream-2);color:var(--green-deep);box-shadow:0 30px 60px -25px rgba(0,0,0,.65)}
 .pv-d{font-family:var(--serif);font-size:3rem;line-height:.85;color:var(--gold-ink)}
 .pv-t small{display:block;white-space:nowrap;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--gold-ink)}
 .pv-t b{display:block;white-space:nowrap;font-family:var(--serif);font-weight:500;font-size:1.2rem;line-height:1.15;margin-top:.15rem}
@@ -597,8 +597,8 @@ p{max-width:68ch}
   .phero-cta{flex-direction:column;align-items:stretch}
   .phero-visual{padding:0 0 2.2rem 1rem}
   .phero-visual::before{inset:-.8rem -.6rem 1.2rem 2rem}
-  .pv-sec{width:36%;border-width:4px}
-  .pv-badge{right:-.2rem;padding:.8rem 1rem;gap:.7rem}
+  .pv-sec{width:30%;border-width:4px}
+  .pv-badge{right:-.2rem;top:1.2rem;padding:.8rem 1rem;gap:.7rem}
   .pv-d{font-size:2.3rem}
   .pv-t b{font-size:1rem}
 }
