@@ -8,22 +8,23 @@ require __DIR__ . '/partials/header.php';
 
 <!-- ============ INÍCIO ============ -->
 <section class="hero" id="inicio">
-  <div class="hero-bg" aria-hidden="true"><img src="/assets/img/pilares/serra.webp" alt="" width="2000" height="1333"></div>
-  <div class="wrap hero-center">
-    <span class="eyebrow">Saúde integrativa na Serra</span>
-    <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
-    <p class="hero-sub">Conectamos profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada e humana da saúde.</p>
-    <div class="hero-cta">
-      <a class="btn btn-gold" href="#quem-somos">Conheça o Congressis <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="/lancamento/">Ver como foi o lançamento</a>
+  <div class="hero-bg" aria-hidden="true"><img src="/assets/brand/textura.webp" alt="" width="2400" height="1642"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Saúde integrativa na Serra</span>
+      <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
+      <p class="hero-sub">Conectamos profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada e humana da saúde.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="/lancamento/">Veja como foi a edição 2026 <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#quem-somos">Conheça o Congressis</a>
+      </div>
+      <ul class="hero-pills" aria-label="Nossos temas">
+        <li>Saúde integral</li><li>Autocuidado</li><li>Longevidade</li>
+      </ul>
     </div>
-    <ul class="hero-pills" aria-label="Nossos temas">
-      <li>Saúde integral</li><li>Autocuidado</li><li>Longevidade</li>
-    </ul>
-    <div class="hero-strip">
-      <figure><img src="/assets/img/evento/grupo-final.webp" alt="Participantes reunidos no encerramento da edição de lançamento" width="1800" height="1200" fetchpriority="high"></figure>
-      <figure><img src="/assets/img/evento/vivencia-mindfulness.webp" alt="Vivência de mindfulness no Congressis" width="1800" height="1200"></figure>
-      <figure><img src="/assets/img/evento/plateia-palco.webp" alt="Plateia acompanhando palestra no Congressis" width="1800" height="1200"></figure>
+    <div class="hero-visual">
+      <figure class="hv-main"><img src="/assets/img/evento/grupo-final.webp" alt="Participantes reunidos no encerramento da edição de lançamento do Congressis" width="1800" height="1200" fetchpriority="high"></figure>
+      <figure class="hv-sec"><img src="/assets/img/evento/vivencia-mindfulness.webp" alt="Vivência de mindfulness no Congressis" width="1800" height="1200"></figure>
       <a class="hv-date" href="#eventos">
         <span class="hv-d">19</span>
         <span class="hv-t"><small>Próxima edição</small><b>Junho de 2027</b></span>
@@ -330,7 +331,7 @@ require __DIR__ . '/partials/header.php';
     </div>
     <div class="partners-cta reveal">
       <p>Sua instituição quer apoiar a educação em saúde na Serra?</p>
-      <a class="btn btn-line" href="mailto:<?= SITE_EMAIL ?>?subject=Parceria%20Congressis">Seja um parceiro <span class="arr">→</span></a>
+      <a class="btn btn-line" href="<?= e(SITE_WA_PARTNER) ?>" target="_blank" rel="noopener">Seja um parceiro <span class="arr">→</span></a>
     </div>
   </div>
 </section>
@@ -360,7 +361,7 @@ require __DIR__ . '/partials/header.php';
     </div>
     <div class="channels reveal reveal-d1">
       <a class="channel" href="<?= SITE_WA_GROUP ?>" target="_blank" rel="noopener">
-        <span class="channel-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg></span>
+        <span class="channel-ic"><?= wa_icon("wa-brand") ?></span>
         <span><small>WhatsApp</small><b>Canal de avisos</b></span><span class="arr">→</span>
       </a>
       <a class="channel" href="https://www.instagram.com/<?= SITE_INSTA ?>" target="_blank" rel="noopener">
