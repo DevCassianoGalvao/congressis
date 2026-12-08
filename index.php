@@ -8,22 +8,27 @@ require __DIR__ . '/partials/header.php';
 
 <!-- ============ INÍCIO ============ -->
 <section class="hero" id="inicio">
-  <div class="hero-media">
-    <img src="/assets/img/pilares/serra.webp" alt="Serra coberta de mata e neblina ao amanhecer" width="2000" height="1333" fetchpriority="high">
-  </div>
-  <div class="wrap hero-inner">
-    <span class="eyebrow">Congressis · Saúde integrativa</span>
-    <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
-    <p class="hero-sub">O Congressis conecta profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada, humana e consciente da saúde.</p>
-    <div class="hero-cta">
-      <a class="btn btn-gold" href="#quem-somos">Conheça o Congressis <span class="arr">→</span></a>
-      <a class="btn btn-ghost" href="/lancamento/">Veja como foi o lançamento</a>
+  <div class="hero-bg" aria-hidden="true"><img src="/assets/img/pilares/serra.webp" alt="" width="2000" height="1333"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">Saúde integrativa na Serra</span>
+      <h1>Saúde é conhecimento. Cuidado é <em>transformação.</em></h1>
+      <p class="hero-sub">Conectamos profissionais da saúde e comunidade para compartilhar saberes, estimular o autocuidado e promover uma visão mais integrada e humana da saúde.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#quem-somos">Conheça o Congressis <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="/lancamento/">Ver como foi o lançamento</a>
+      </div>
+      <ul class="hero-pills" aria-label="Nossos temas">
+        <li>Saúde integral</li><li>Autocuidado</li><li>Longevidade</li>
+      </ul>
     </div>
-    <div class="hero-foot">
-      <div class="hero-pills"><span>Saúde integral</span><span>Autocuidado</span><span>Longevidade</span></div>
-      <a class="hero-next" href="#eventos">
-        <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
-        <span>Próxima edição<b>19 de junho de 2027</b></span>
+    <div class="hero-visual">
+      <figure class="hv-main"><img src="/assets/img/evento/grupo-final.webp" alt="Participantes reunidos no encerramento da edição de lançamento" width="1800" height="1200" fetchpriority="high"></figure>
+      <figure class="hv-side"><img src="/assets/img/evento/vivencia-mindfulness.webp" alt="Vivência de mindfulness no Congressis" width="1800" height="1200"></figure>
+      <a class="hv-date" href="#eventos">
+        <span class="hv-d">19</span>
+        <span class="hv-t"><small>Próxima edição</small><b>Junho de 2027</b></span>
+        <span class="arr" aria-hidden="true">→</span>
       </a>
     </div>
   </div>
@@ -32,7 +37,7 @@ require __DIR__ . '/partials/header.php';
 <!-- ============ MANIFESTO ============ -->
 <section class="sec bg-cream-2 manifesto">
   <div class="wrap reveal">
-    <img class="seal" src="/assets/brand/favicon.png" alt="" width="68" height="68" loading="lazy">
+    <img class="seal" src="/assets/brand/selo.webp" alt="" width="240" height="236" loading="lazy">
     <blockquote>Acreditamos que uma vida mais saudável começa com <em>conhecimento, consciência e escolhas.</em></blockquote>
     <p>Ciência, educação e experiências para transformar a maneira como cuidamos da vida.</p>
   </div>
@@ -168,6 +173,7 @@ require __DIR__ . '/partials/header.php';
         <p>Promoção de saúde ao longo da vida, envelhecimento saudável e bem-estar.</p>
       </article>
     </div>
+    <p class="swipe-hint" aria-hidden="true">Deslize para ver os cinco pilares <span>→</span></p>
   </div>
 </section>
 
@@ -199,6 +205,7 @@ require __DIR__ . '/partials/header.php';
           <h3>Dra. Adryelle Huber Puga</h3>
           <p class="founder-tag">Transformando a prática odontológica por meio da estética, da reabilitação oral e da saúde integrativa, unindo ciência, bem-estar e cuidado centrado no ser humano.</p>
           <p class="founder-bio">Com mais de 20 anos dedicados à saúde, construiu uma trajetória marcada pela atuação clínica, acadêmica e empreendedora. Cirurgiã-dentista, professora e empresária, iniciou sua carreira na Prótese Dentária, atuando posteriormente como docente e coordenadora de curso técnico na área. Possui formação complementar em Prótese sobre Implantes, pós-graduação em Aromaterapia Clínica e é pós-graduanda em Saúde Integrativa. É criadora do método OdontoWellness®, fundadora do Be Angatu e diretora executiva do Projeto Delas por Elas, iniciativa voltada à reabilitação odontológica de mulheres em situação de vulnerabilidade. Sua atuação é pautada na integração entre ciência, prevenção, qualidade de vida e desenvolvimento humano, acreditando que a verdadeira transformação da saúde acontece quando o cuidado ultrapassa a doença e contempla o indivíduo de forma integral.</p>
+          <button class="more-btn" type="button" data-more aria-expanded="false">Ler trajetória completa</button>
         </div>
       </article>
       <article class="founder reveal">
@@ -208,6 +215,7 @@ require __DIR__ . '/partials/header.php';
           <h3>Dra. Aretuza Pires dos Santos Lattanzi</h3>
           <p class="founder-tag">Transformando a saúde pública, a odontologia e o desenvolvimento humano através da ciência, gestão e inovação.</p>
           <p class="founder-bio">Com mais de 21 anos de experiência, construiu uma trajetória marcada pela liderança, excelência acadêmica e atuação estratégica na saúde coletiva. Referência em Políticas Públicas de Saúde, é Mestra e Doutoranda em Odontologia (linha de pesquisa em Saúde Coletiva), Especialista em Odontologia do Trabalho, com pós-graduações em Saúde da Família, Gestão de Organização Pública de Saúde e Saúde Complementar e Integrativa, além de MBA em Desenvolvimento Humano. Destaca-se por sua atuação em instituições e espaços de representação profissional: membro do CABSIN; Conselheira e Coordenadora da Comissão de Odontologia do Trabalho do CRO-RJ; membro das Comissões de Práticas Integrativas e de Políticas Públicas do CRO-RJ; Coordenadora da VISAT; Presidente do Conselho Municipal de Saúde de Cantagalo (RJ); colunista do Portal Serra News RJ; e fundadora do Instituto Aretuza Lattanzi.</p>
+          <button class="more-btn" type="button" data-more aria-expanded="false">Ler trajetória completa</button>
         </div>
       </article>
     </div>

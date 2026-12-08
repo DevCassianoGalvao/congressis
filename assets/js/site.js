@@ -70,6 +70,15 @@
     });
   }
 
+  // Ler mais (bio das fundadoras no celular)
+  document.querySelectorAll('[data-more]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = b.previousElementSibling; var open = t.classList.toggle('open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? 'Mostrar menos' : 'Ler trajetória completa';
+    });
+  });
+
   // Ano no rodapé
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();

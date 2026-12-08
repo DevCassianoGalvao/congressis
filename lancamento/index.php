@@ -46,7 +46,7 @@ $fotos = [
     <div class="head reveal">
       <span class="eyebrow">Galeria</span>
       <h2>Momentos que ficaram</h2>
-      <p class="lead">Clique em uma foto para ampliar.</p>
+      <p class="lead">Toque em uma foto para ampliar.</p>
     </div>
     <div class="gallery">
       <?php foreach ($fotos as [$slug, $legenda, $w, $hgt]): ?>
