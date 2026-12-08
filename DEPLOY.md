@@ -6,7 +6,7 @@ Fluxo normal, a cada atualização:
 3. "Update from Remote" e depois "Deploy HEAD Commit".
 
 O deploy só copia/atualiza arquivos. Nunca apaga nada e nunca toca em:
-`2026/config/config.php`, `2026/uploads/*` (imagens), `2026/logs/*.log` e `.htaccess` da raiz.
+`2026/config/config.php`, `2026/uploads` (imagens), `2026/logs` e `.htaccess` da raiz.
 O banco de dados não é mexido.
 
 Mudou o `.htaccess` da raiz no repo? Copie à mão para a raiz do domínio

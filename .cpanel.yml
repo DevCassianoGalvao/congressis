@@ -15,9 +15,8 @@ deployment:
       --exclude=/.cpanel.yml --exclude=/.gitignore --exclude=/DEPLOY.md
       --exclude=/.htaccess
       --exclude=/2026/config/config.php
-      --exclude=/2026/uploads/sponsors/*[!.]*
-      --exclude=/2026/uploads/speakers/*[!.]*
-      --exclude=/2026/logs/*.log
+      --exclude=/2026/uploads
+      --exclude=/2026/logs
       --exclude=/2026/install.php --exclude=/2026/seed.php
       --exclude=/2026/preview --exclude=/2026/_convert_webp.php
       ./ /home/xdigcomb/congressis.com.br/
